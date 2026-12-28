@@ -1,6 +1,6 @@
 (() => {
-const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], root = document.documentElement, AR = {}, clamp = (x, a, b) => Math.max(a, Math.min(b, x)); $$('[data-i]').forEach(e => AR[e.dataset.i] = e.innerHTML);
-let lang = 'ar', rel = null, phase = -1;
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], root = document.documentElement, EN = {}, clamp = (x, a, b) => Math.max(a, Math.min(b, x)); $$('[data-i]').forEach(e => EN[e.dataset.i] = e.innerHTML);
+let lang = 'en', rel = null, phase = -1;
 function setLang(l) { lang = l; root.lang = l; root.dir = l === 'ar' ? 'rtl' : 'ltr'; document.title = T[l].title; $$('[data-i]').forEach(e => { const s = l === 'ar' ? AR[e.dataset.i] : EN[e.dataset.i]; if (s) e.innerHTML = s }); const b = $('#lang'); b.textContent = l === 'ar' ? 'English' : 'العربية'; b.lang = l === 'ar' ? 'en' : 'ar'; meta(); phase = -1; quota(); scroll(); dispatchEvent(new Event('resize')); try { localStorage.lang = l } catch {} }
 $('#lang').onclick = () => setLang(lang === 'ar' ? 'en' : 'ar');
 function meta() { if (rel) { $$('[data-meta]').forEach(e => e.textContent = T[lang].meta(rel)); $('#sha').textContent = rel.sha256 } }
@@ -25,5 +25,5 @@ let n = 90; function tick() { if (vis || n === 90) { const [d, u] = wave(n++ * .
 // التحميل
 if (!/Windows/i.test(navigator.userAgent)) root.classList.add('nowin'); $('#send').onclick = async e => { const url = location.href.split('#')[0]; try { if (navigator.share) await navigator.share({ title: 'Tayar', url }); else { await navigator.clipboard.writeText(url); e.target.textContent = T[lang].copied } } catch {} };
 $('#dl').onclick = e => { const b = e.currentTarget; b.textContent = T[lang].start; setTimeout(() => b.innerHTML = lang === 'ar' ? AR.cta : EN.cta, 4000) };
-let l = 'ar'; try { l = localStorage.lang || 'ar' } catch {} if (/[?&]en\b/.test(location.search)) l = 'en'; if (l === 'en') setLang('en'); else { quota(); scroll() }
+let l = 'en'; try { l = localStorage.lang || 'en' } catch {} if (/[?&]ar\b/.test(location.search)) l = 'ar'; if (/[?&]en\b/.test(location.search)) l = 'en'; if (l === 'ar') setLang('ar'); else { quota(); scroll() }
 })();
