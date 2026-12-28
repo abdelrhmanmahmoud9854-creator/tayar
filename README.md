@@ -1,6 +1,6 @@
 <p align="center"><a href="https://abdelrhmanmahmoud9854-creator.github.io/tayar/"><img src="assets/share.jpg" alt="Tayar" width="820"></a></p>
 
-## Tayar. Your internet, for real.
+## Tayar. Your internet, in focus.
 
 A small Windows 10/11 program that measures your line every second and tells you where the problem is: your PC, your router or your provider. No account, no ads, no administrator needed.
 
@@ -8,7 +8,7 @@ A small Windows 10/11 program that measures your line every second and tells you
 
 <div dir="rtl">
 
-## Tayar، إنترنتك على حقيقته
+## Tayar، إنترنتك بكل وضوح
 
 برنامج صغير لويندوز 10 و11 يقيس خطك كل ثانية، ويقول لك أين المشكلة: عندك، أم في الراوتر، أم عند الشركة.
 

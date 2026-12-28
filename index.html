@@ -3,76 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tayar. Your internet, for real.</title>
+<title>Tayar. Your internet, in focus.</title>
 <meta name="description" content="A small Windows program that measures your line every second and tells you where the problem is: your PC, your router or your provider.">
 <meta name="theme-color" content="#0a0f1d">
 <link rel="canonical" href="https://abdelrhmanmahmoud9854-creator.github.io/tayar/">
-<meta property="og:type" content="website"><meta property="og:title" content="Tayar. Your internet, for real."><meta property="og:description" content="It measures your line every second and tells you where the problem is. Free for Windows 10 and 11."><meta property="og:url" content="https://abdelrhmanmahmoud9854-creator.github.io/tayar/"><meta property="og:image" content="https://abdelrhmanmahmoud9854-creator.github.io/tayar/assets/share.jpg?en"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="Tayar. Your internet, in focus."><meta property="og:description" content="It measures your line every second and tells you where the problem is. Free for Windows 10 and 11."><meta property="og:url" content="https://abdelrhmanmahmoud9854-creator.github.io/tayar/"><meta property="og:image" content="https://abdelrhmanmahmoud9854-creator.github.io/tayar/assets/share.jpg?6"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.png"><link rel="preload" href="assets/alexandria.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?2">
+<link rel="stylesheet" href="style.css?6">
 </head>
 <body>
 <canvas id="flow" aria-hidden="true"></canvas>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="windows" viewBox="0 0 20 20"><path fill="currentColor" d="M1 1h8.2v8.2H1zm9.8 0H19v8.2h-8.2zM1 10.8h8.2V19H1zm9.8 0H19V19h-8.2z"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v15m-6-6 6 6 6-6M4 21h16"/></symbol>
+</svg>
 <header>
-  <a class="brand" href="#top" dir="ltr"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9.6 25.2A11 11 0 0 1 13.2 5.4" stroke="#6fc3ff"/><path d="M19.6 5.6a11 11 0 0 1 4.8 18.5" stroke="#f5b754"/><path d="M16 17 19.4 9" stroke="#edf2fc"/></svg>Tayar</a>
-  <nav><button id="lang" type="button" lang="ar">العربية</button><a class="get small" data-get href="#get" data-i="nav_get">Download</a></nav>
+  <a class="brand" href="#top" dir="ltr"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6.9 24.6A12.5 12.5 0 0 1 12.5 4" stroke="#6fc3ff"/><path d="M19.5 4a12.5 12.5 0 0 1 5.6 20.6" stroke="#ffb454"/><path d="M16 16 19.6 9" stroke="currentColor"/><circle cx="16" cy="16" r="2.8" fill="currentColor" stroke="none"/></svg>Tayar</a>
+  <nav><button id="lang" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg><span lang="ar">العربية</span></button>
+  <a class="small" data-get href="#get"><span data-i="nav_get">Download</span><svg aria-hidden="true"><use href="#down"/></svg></a></nav>
 </header>
 <main id="top">
   <section class="hero" id="hero">
-    <h1><span class="sr">Tayar تيار. </span><span data-i="h1">Your internet,<br>for real.</span></h1><p class="mean" lang="en"><b>tayar</b> is Arabic for current</p>
-    <div class="lead"><p data-i="lead">A small Windows program that measures your line every second and tells you where the problem is: your PC, your router or your provider.</p>
-      <a class="get" data-get href="#get" data-i="cta">Download Tayar for Windows</a><p class="meta" data-meta></p></div>
-    <p class="ping" id="ping" hidden><b dir="ltr"></b><span data-i="ping">Your line’s response time right now, measured by this page. The current you see moves at its pace.</span></p>
-    <i class="p" style="--x:84;--y:78" data-w="54" data-a="26"></i><i class="p" style="--x:80;--y:102" data-w="80" data-a="44"></i>
+    <div class="title-art" aria-hidden="true"></div>
+    <p class="mean" data-i="mean">Tayar &nbsp; / &nbsp; Arabic for current</p>
+    <h1><span class="sr">Tayar تيار. </span><span data-i="h1">Your internet, <em>in focus.</em></span></h1>
+    <p class="intro" data-i="lead">Tayar checks your connection every second. When it drops, see if it’s your PC, your router or your provider.</p>
+    <a class="get" data-get href="#get"><svg aria-hidden="true"><use href="#windows"/></svg><span data-i="cta">Download for Windows</span></a>
+    <p class="meta" data-meta></p>
+    <div class="telemetry"><p class="ping" id="ping" hidden><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M0 10h9l4-6 5 14 5-16 5 11 3-3h9"/></svg><span data-i="ping">Page response</span><b dir="ltr"></b></p>
+    <a class="explore" href="#live"><span data-i="explore">Explore</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a></div>
   </section>
-
-  <section class="real">
-    <i class="p r0" style="--x:82;--y:15" data-w="48" data-a="26"></i>
-    <h2 data-i="real_h">Every number has a source.</h2>
-    <p class="say" data-i="real_p">Speed comes from your network card’s own counter, four times a second. In our test it was within 0.35% of the Windows counter.</p>
-    <figure class="stage" dir="ltr"><img class="shot" src="assets/live.webp" width="1779" height="1020" alt="Tayar: download, upload, stability and traffic" data-tilt><img class="shot over" src="assets/mini.webp" width="680" height="640" alt="Tayar mini window" loading="lazy"></figure>
-    <i class="p" style="--x:50;--y:52" data-w="150" data-a="70"></i><i class="p" style="--x:3;--y:96" data-w="30" data-a="18"></i>
+  <section class="real" id="live">
+    <div class="copy"><p class="label" data-i="live">Live monitor</p>
+    <h2 data-i="real_h">Straight from<br>the source.</h2>
+    <p class="say" data-i="real_p">Tayar reads your network adapter four times a second. In our test, it came within 0.35% of the Windows counter.</p></div>
+    <figure class="stage" dir="ltr"><img class="shot" src="assets/live.webp" width="1779" height="1020" alt="The main Tayar window showing download, upload, line stability and live traffic" data-alt="live_alt"></figure>
   </section>
 
   <section class="where" id="where"><div class="pin">
-    <i class="p" style="--x:-4.6;--y:14" data-w="15" data-a="8"></i>
+    <p class="label" data-i="diagnose">Outage log</p>
     <h2 data-i="where_h">Where did it break?</h2>
-    <div class="verdict" aria-live="polite"><strong id="vh"></strong><span id="vp"></span></div>
+    <p class="say" data-i="where_p">Tayar checks all four points every second and logs when each outage starts and ends.</p>
+    <p class="hint" data-i="pick">Choose a point to simulate an outage.</p>
     <ol class="chain">
-      <li><i class="p n" data-w="17" data-a="7" data-z="0"></i><button type="button" data-cut="1"><svg viewBox="0 0 40 40"><rect x="6" y="8" width="28" height="19" rx="3"/><path d="M14 33h12M20 27v6"/></svg><span data-i="n0">Your PC</span></button></li>
-      <li><i class="p n" data-w="17" data-a="7" data-z="1"></i><button type="button" data-cut="2"><svg viewBox="0 0 40 40"><rect x="6" y="21" width="28" height="11" rx="3"/><path d="M12 26.500h.01M18 26.500h.01M28 21V8M23 11q5-5 10 0"/></svg><span data-i="n1">Router</span></button></li>
-      <li><i class="p n" data-w="17" data-a="7" data-z="2"></i><button type="button" data-cut="3"><svg viewBox="0 0 40 40"><path d="M20 12 11 34M20 12l9 22M14.500 26h11M20 12V8M12 5q-5 6 0 12M28 5q5 6 0 12"/></svg><span data-i="n2">Provider</span></button></li>
-      <li><i class="p n" data-w="17" data-a="7" data-z="3"></i><button type="button" data-cut="4"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14"/><path d="M6 20h28M20 6q-11 14 0 28M20 6q11 14 0 28"/></svg><span data-i="n3">Internet</span></button></li>
+      <li><button type="button" data-cut="1"><svg viewBox="0 0 40 40"><rect x="6" y="8" width="28" height="19" rx="3"/><path d="M14 33h12M20 27v6"/></svg><span data-i="n0">Your PC</span></button></li>
+      <li><button type="button" data-cut="2"><svg viewBox="0 0 40 40"><rect x="6" y="21" width="28" height="11" rx="3"/><path d="M12 26.500h.01M18 26.500h.01M28 21V8M23 11q5-5 10 0"/></svg><span data-i="n1">Router</span></button></li>
+      <li><button type="button" data-cut="3"><svg viewBox="0 0 40 40"><path d="M20 12 11 34M20 12l9 22M14.500 26h11M20 12V8M12 5q-5 6 0 12M28 5q5 6 0 12"/></svg><span data-i="n2">Provider</span></button></li>
+      <li><button type="button" data-cut="4"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14"/><path d="M6 20h28M20 6q-11 14 0 28M20 6q11 14 0 28"/></svg><span data-i="n3">Internet</span></button></li>
     </ol>
-    <p class="hint" data-i="where_p">It checks all four every second and logs every drop: from what time, to what time.</p>
-    <i class="p" style="--x:105;--y:104" data-w="50" data-a="30"></i>
+    <div class="verdict" aria-live="polite"><strong id="vh"></strong><span id="vp"></span></div>
   </div></section>
 
   <section class="quota">
-    <i class="p qa" style="--x:53;--y:5" data-w="60" data-a="14"></i>
-    <div><h2 data-i="quota_h">Your quota has an end.<br>See it coming.</h2><p class="say" data-i="quota_p">Enter what is left and your renewal day. Tayar works out a safe amount per day and warns you before it runs out. If your speed is suddenly capped, it tells you the quota may be finished.</p></div>
+    <div class="copy"><p class="label" data-i="quota">Data quota</p>
+    <h2 data-i="quota_h">Make it last<br>until renewal.</h2><p class="say" data-i="quota_p">Enter your remaining data and renewal date. Tayar works out a daily budget and warns you before you run out.</p></div>
     <form class="try" onsubmit="return false"><output id="qo"><b dir="ltr"></b><span></span></output>
       <label><span data-i="q_left">Left in your quota</span><em id="ql" dir="ltr"></em><input id="left" type="range" min="0" max="140" value="61"></label>
       <label><span data-i="q_days">Days until renewal</span><em id="qd" dir="ltr"></em><input id="days" type="range" min="1" max="30" value="9"></label></form>
-    <i class="p qa" style="--x:52;--y:55" data-w="60" data-a="12"></i><i class="p qa" style="--x:56;--y:100" data-w="60" data-a="20"></i>
   </section>
 
   <section class="tiny">
-    <h2 data-i="tiny_h">Small enough to forget.</h2><p class="say" data-i="tiny_p">Pull the window to any size and leave it in a corner. Drag the handle and try it.</p>
-    <div class="desk"><div class="mini" id="mini" dir="ltr"><div class="in"><div class="g d"><svg viewBox="0 0 120 104"><path d="M27 93a46 46 0 1 1 66 0"/><path class="v" d="M27 93a46 46 0 1 1 66 0" pathLength="100"/></svg><b></b><small>↓ MB/s</small></div><div class="g u"><svg viewBox="0 0 120 104"><path d="M27 93a46 46 0 1 1 66 0"/><path class="v" d="M27 93a46 46 0 1 1 66 0" pathLength="100"/></svg><b></b><small>↑ MB/s</small></div><canvas></canvas><p><i></i>Real internet<span>62 ms</span><em>97%</em></p></div><button type="button" id="grip" aria-label="Resize"></button></div><small class="demo" data-i="demo">Preview with sample numbers</small></div>
-    <i class="p t0" style="--x:76;--y:10" data-w="40" data-a="22"></i><i class="p" style="--x:62;--y:55" data-w="90" data-a="50"></i><i class="p" style="--x:70;--y:99" data-w="56" data-a="36"></i>
+    <div class="copy"><p class="label" data-i="mini">Mini window</p>
+    <h2 data-i="tiny_h">Keep an eye<br>on the line.</h2><p class="say" data-i="tiny_p">Leave Tayar in a corner of your screen. Drag the handle to try a different size.</p></div>
+    <div class="desk"><div class="mini" id="mini" dir="ltr"><img src="assets/mini.webp" alt="The Tayar mini window showing download and upload speed" data-alt="mini_alt" width="680" height="640"><button type="button" id="grip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12v7h7m0-14h7v7M5 19 19 5"/></svg><span class="sr" data-i="resize">Resize with the arrow keys</span></button></div></div>
   </section>
 
   <section class="proof">
-    <div class="txt"><h2 data-i="proof_h">Call your provider<br>with proof.</h2><p class="say" data-i="proof_p">A one-page Arabic report: every drop with its time and length, and the speed you pay for next to the speed you get. It stays on your PC until you send it.</p></div>
+    <div class="copy"><p class="label" data-i="report">Arabic report</p><h2 data-i="proof_h">Call your provider<br>with proof.</h2><p class="say" data-i="proof_p">One page shows every outage, how long it lasted and the speed you got next to the speed you paid for. It stays on your PC until you share it.</p></div>
     <article class="sheet" lang="ar" dir="rtl"><small>نموذج</small><h3>تقرير قياس خط الإنترنت</h3><dl><div><dt>ثبات الخط</dt><dd>91.4%</dd></div><div><dt>انقطاع من جهة الشركة</dt><dd>3</dd></div></dl>
       <table><tr><th>من</th><th>إلى</th><th>ماذا حدث</th></tr><tr><td>21:14</td><td>21:17</td><td>خط الشركة بعد الراوتر</td></tr><tr><td>22:02</td><td>22:41</td><td>عدم استقرار</td></tr><tr><td>23:30</td><td>23:31</td><td>خط الشركة بعد الراوتر</td></tr><tr><td>02:05</td><td>02:09</td><td>خط الشركة بعد الراوتر</td></tr></table>
       <table class="sp"><tr><th></th><th>في الاشتراك</th><th>المقاسة</th></tr><tr><td>التحميل</td><td>30 ميجابت</td><td>18.6 ميجابت</td></tr></table></article>
-    <i class="p" style="--x:74;--y:50" data-w="120" data-a="60"></i><i class="p" style="--x:94;--y:102" data-w="40" data-a="26"></i>
   </section>
 
   <section class="more">
-    <h2 data-i="more_h">And more.</h2>
+    <h2 data-i="more_h">A closer look.</h2>
     <ul>
       <li><h3 data-i="m1h">Who is using it now</h3><p data-i="m1p">Every program with its real speed, live. It can also tell you when a certain download finishes.</p></li>
       <li><h3 data-i="m2h">You, or the website</h3><p data-i="m2p">It measures the site step by step and compares it with your line at the same moment.</p></li>
@@ -80,18 +84,16 @@
       <li><h3 data-i="m4h">Who shares your router</h3><p data-i="m4p">How many devices, and their names when known. Usage per device cannot be measured from your PC, and Tayar says so.</p></li>
       <li><h3 data-i="m5h">It updates itself</h3><p data-i="m5p">Every new version is signed. Anything without our signature is not installed.</p></li>
     </ul>
-    <i class="p" style="--x:96.5;--y:40" data-w="22" data-a="14"></i><i class="p" style="--x:95.5;--y:82" data-w="26" data-a="16"></i>
   </section>
 
   <section class="end" id="get">
-    <i class="p" style="--x:88;--y:26" data-w="44" data-a="30"></i>
-    <h2 data-i="end_h">Open it once.<br>Know your line.</h2>
-    <div class="dock"><i class="p" style="--x:150;--y:20" data-w="16" data-a="8"></i><i class="p" style="--x:96;--y:50" data-w="5" data-a="0"></i><a class="get big" id="dl" href="https://github.com/abdelrhmanmahmoud9854-creator/tayar/releases/latest/download/TayarSetup.exe" data-i="cta">Download Tayar for Windows</a></div>
+    <h2 data-i="end_h">Know your line.</h2>
+    <div class="dock"><a class="get big" id="dl" href="https://github.com/abdelrhmanmahmoud9854-creator/tayar/releases/latest/download/TayarSetup.exe"><svg aria-hidden="true"><use href="#windows"/></svg><span data-i="cta">Download for Windows</span></a></div>
     <p class="meta" data-meta></p><button type="button" class="send" id="send" data-i="send">Copy the link and open it on your PC</button>
     <div class="first"><h3 data-i="first_h">The first time you open it</h3><p data-i="first_p">Windows may show a blue screen because the program is new and has no publisher certificate yet. Choose <bdi>More info</bdi>, then <bdi>Run anyway</bdi>. Then press <bdi>Install</bdi>. No administrator needed.</p></div>
     <div class="first"><h3 data-i="priv_h">Your data</h3><p data-i="priv_p">No account, no ads, and nothing about you is collected or sent. Records stay on your PC.</p></div>
     <p class="sha"><span data-i="sha">File fingerprint</span> <code dir="ltr" id="sha"></code></p>
   </section>
 </main>
-<script src="text.js?2"></script><script src="flow.js"></script><script src="page.js"></script>
+<script src="text.js?6"></script><script src="flow.js?6"></script><script src="page.js?6"></script>
 </body></html>
